@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small MCP server that lets AI assistants read a portfolio.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node serve.js",
+    "build": "node build.js",
+    "test": "node --test tests/test.js"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Ferry map",
+  "client": "Kestrelgate Ferries",
+  "years": "2023 to 2024",
+  "summary": "One folded map for 23 ferry stops, readable in the wind.",
+  "url": "https://maritquaile.example/work/ferry-map",
+  "cover": "https://maritquaile.example/img/ferry-map-cover.jpg",
+  "opening": "Passengers were using three leaflets that disagreed with each other. The new map shows all 23 stops on one sheet, folds to the size of a phone and can be read with one hand on the railing.",
+  "facts": {
+    "Role": "Drawing, lettering and print production",
+    "Format": "Folded sheet, 420 by 297 mm, printed on both sides",
+    "Tools": "Ink, Illustrator, InDesign"
+  },
+  "images": [
+    {
+      "url": "https://maritquaile.example/img/ferry-map-cover.jpg",
+      "caption": "The map unfolded on deck",
+      "made": "photograph"
+    },
+    {
+      "url": "https://maritquaile.example/img/ferry-map-front.png",
+      "caption": "The front of the sheet",
+      "made": "final artwork"
+    },
+    {
+      "url": "https://maritquaile.example/img/ferry-map-poster.jpg",
+      "caption": "How it could look as a poster at the terminal",
+      "made": "mockup, never printed"
+    }
+  ]
+}

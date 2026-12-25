@@ -1,0 +1,28 @@
+{
+  "questions": [
+    {
+      "question": "What kind of maps does Marit draw?",
+      "answer": "Maps for people on foot, on a bike or on a boat. The ferry map for Kestrelgate Ferries is the largest one: 23 stops on a sheet that folds to the size of a phone.",
+      "sources": [{ "label": "Ferry map", "url": "https://maritquaile.example/work/ferry-map" }]
+    },
+    {
+      "question": "Is AI used in the drawings?",
+      "answer": "The drawings are made by hand. AI is used for sorting reference photos and for checking the spelling of street names, and every image in the portfolio says how it was made.",
+      "sources": [{ "label": "How AI is used", "url": "https://maritquaile.example/ai" }]
+    },
+    {
+      "question": "Which languages can we work in?",
+      "answer": "Dutch and English. The museum trail was drawn and written in both.",
+      "sources": [{ "label": "Museum trail", "url": "https://maritquaile.example/work/museum-trail" }]
+    },
+    {
+      "question": "What does a map or a print cost?",
+      "answer": "Prices aren't published, because they depend on the size and on how the map will be used. Write to hello@maritquaile.example with both and you get a quote."
+    },
+    {
+      "question": "Does Marit make prints, and how many copies are there?",
+      "answer": "Marit prints small editions in the studio. The tide calendar comes in 150 numbered copies a year, in two colors.",
+      "sources": [{ "label": "Tide calendar", "url": "https://maritquaile.example/work/tide-calendar" }]
+    }
+  ]
+}

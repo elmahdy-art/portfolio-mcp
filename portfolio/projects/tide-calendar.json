@@ -1,0 +1,20 @@
+{
+  "title": "Tide calendar",
+  "client": "Own project",
+  "years": "Every year since 2021",
+  "summary": "A year of high and low water as one long line.",
+  "url": "https://maritquaile.example/work/tide-calendar",
+  "cover": "https://maritquaile.example/img/tide-calendar.jpg",
+  "opening": "The tide tables for one harbor, drawn as a single line that rises and falls across twelve months. It is screen printed in the studio in 150 numbered copies.",
+  "facts": {
+    "Format": "Screen print in two colors, 300 by 900 mm",
+    "Tools": "Python for the line, everything else by hand"
+  },
+  "images": [
+    {
+      "url": "https://maritquaile.example/img/tide-calendar.jpg",
+      "caption": "The 2024 edition on the drying rack",
+      "made": "photograph"
+    }
+  ]
+}

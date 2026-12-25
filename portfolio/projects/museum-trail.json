@@ -1,0 +1,20 @@
+{
+  "title": "Museum trail",
+  "client": "Ostrander Tide Museum",
+  "years": "2022",
+  "summary": "A trail in Dutch and English that children can follow without reading much.",
+  "url": "https://maritquaile.example/work/museum-trail",
+  "cover": "https://maritquaile.example/img/museum-trail.jpg",
+  "opening": "Fourteen drawings of sea animals lead children from room to room. Each one looks toward the next, so a child who can't read yet still finds the way.",
+  "facts": {
+    "Role": "Drawing, text and signs",
+    "Languages": "Dutch and English"
+  },
+  "images": [
+    {
+      "url": "https://maritquaile.example/img/museum-trail.jpg",
+      "caption": "The crab that points to the stairs",
+      "made": "photograph"
+    }
+  ]
+}

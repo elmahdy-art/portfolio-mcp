@@ -1,0 +1,12 @@
+{
+  "name": "Marit Quaile",
+  "role": "Illustrator and map maker",
+  "location": "Rotterdam, the Netherlands",
+  "languages": ["English", "Dutch"],
+  "intro": "Hand-drawn maps and pictures for places people visit on foot, by bike or by boat.",
+  "email": "hello@maritquaile.example",
+  "url": "https://maritquaile.example/",
+  "resume": {
+    "pdf": "https://maritquaile.example/marit-quaile-resume.pdf"
+  }
+}

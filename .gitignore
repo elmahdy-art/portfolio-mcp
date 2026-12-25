@@ -1,0 +1,9 @@
+dist/
+node_modules/
+.wrangler/
+.dev.vars
+.env
+
+# Things that are not ready. The server skips this folder too.
+drafts/
+.DS_Store

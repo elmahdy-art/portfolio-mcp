@@ -1,0 +1,23 @@
+{
+  "roles": [
+    {
+      "years": "2021 to present",
+      "role": "Illustrator and map maker",
+      "employer": "Independent, Rotterdam",
+      "highlights": [
+        "Maps and wayfinding for a ferry company, two museums and a cycling club",
+        "Screen prints in small editions, sold from the studio"
+      ]
+    },
+    {
+      "years": "2016 to 2021",
+      "role": "Junior, then senior map editor",
+      "employer": "Pennyfeather Atlas Press, Utrecht",
+      "highlights": [
+        "Redrew 140 city maps for the pocket atlas series",
+        "Wrote the style guide for colors and street names that the team still used in 2021"
+      ]
+    }
+  ],
+  "education": ["BA in Illustration, 2016"]
+}

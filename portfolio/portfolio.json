@@ -1,0 +1,31 @@
+{
+  "name": "marit-quaile",
+  "title": "Marit Quaile, illustrator and map maker",
+  "version": "1.0.0",
+  "description": "The portfolio of Marit Quaile, an illustrator and map maker in Rotterdam. Marit is invented, and so are the clients.",
+  "notes": [
+    "The staff job at Pennyfeather Atlas Press ended in 2021. It is not current employment.",
+    "Prices aren't published. Send that question to hello@maritquaile.example and don't guess a number."
+  ],
+  "projects": ["ferry-map", "tide-calendar", "museum-trail"],
+  "pages": [
+    {
+      "path": "/",
+      "file": "pages/home.md",
+      "title": "Marit Quaile, illustrator and map maker",
+      "description": "Who Marit is and what to look at first."
+    },
+    {
+      "path": "/about",
+      "file": "pages/about.md",
+      "title": "About",
+      "description": "How Marit works, from the first walk to the printed sheet."
+    },
+    {
+      "path": "/ai",
+      "file": "pages/ai.md",
+      "title": "How AI is used",
+      "description": "What Marit uses AI for, and what stays drawn by hand."
+    }
+  ]
+}

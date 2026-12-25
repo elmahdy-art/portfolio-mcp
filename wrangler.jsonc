@@ -1,0 +1,7 @@
+// Cloudflare Workers settings. Change "name" to what you want in the address.
+{
+  "name": "portfolio-mcp",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-07-01",
+  "build": { "command": "node build.js", "watch_dir": "portfolio" }
+}
