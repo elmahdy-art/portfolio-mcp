@@ -39,7 +39,7 @@ There is no login. The live site uses its own code and data. The teaching exampl
 
 ## Try it on your computer
 
-You need [Node](https://nodejs.org) 22 or newer. There is nothing to install and no API key.
+You need [Node](https://nodejs.org) 22 or newer. The sample server needs no packages, account or API key. Any AI assistant you connect uses its own plan or billing.
 
 ```
 git clone https://github.com/mAhDy505/portfolio-mcp
@@ -47,7 +47,7 @@ cd portfolio-mcp
 node serve.js
 ```
 
-It starts with the sample and prints the line that connects Claude Code to it.
+The server starts with Marit’s fictional portfolio and prints the connection command. To check the sample without an assistant, run `node --test tests/test.js` from the project folder.
 
 ## What an assistant can ask for
 
@@ -105,6 +105,8 @@ What each field has to be is in [`src/check.js`](src/check.js). After a change, 
 
 ## Put it online
 
+**Review the files first.** Anyone can read the published portfolio. Use `node build.js` to check the contents and review any extra fields. A public GitHub repository also exposes tracked files outside the server’s list. Keep unpublished drafts out of Git.
+
 It is ready for [Cloudflare Workers](https://developers.cloudflare.com/workers/), where my own site runs. Choose a name in [`wrangler.jsonc`](wrangler.jsonc), then:
 
 ```
@@ -123,6 +125,8 @@ Cloudflare asks you to sign in the first time. At the end it prints your address
 - **Don't use it for private data.** Any web page may call it, which is fine for a portfolio and wrong for anything else.
 
 ## How it was tested
+
+The local checks cover this portfolio and the behavior of its seven tools. The official suites also test features this server does not implement. The table reports both sets of results separately.
 
 ```
 node --test tests/test.js
