@@ -541,7 +541,8 @@ describe("the folder", () => {
 describe("the README", () => {
   test("its files, tools and numbers are the real ones", async () => {
     const read = (path) => readFileSync(fileURLToPath(new URL(`../${path}`, import.meta.url)), "utf8");
-    const readme = read("README.md");
+    // Git can check out Markdown with CRLF. The server always prints LF.
+    const readme = read("README.md").replace(/\r\n/g, "\n");
     for (const [, link] of readme.matchAll(/\]\((?!https?:)([^)#]+)\)/g)) assert.ok(existsSync(new URL(`../${link}`, import.meta.url)), link);
     const { result } = await old("tools/list");
     assert.deepEqual([...readme.matchAll(/^\| `([a-z_]+)` \|/gm)].map((m) => m[1]), result.tools.map((t) => t.name));

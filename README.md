@@ -1,8 +1,16 @@
 # A portfolio that AI assistants can read
 
-This is a small server that lets an AI assistant look things up in a portfolio. You put your work in one folder. Someone connects Claude to it, asks about your projects, and gets answers from what you wrote. It speaks [MCP](https://modelcontextprotocol.io), the standard that assistants use to reach outside tools.
+An illustrator drew a museum trail in Dutch and English. Does that mean she teaches English? The first version of my portfolio assistant said yes.
 
-It comes with a sample portfolio that belongs to Marit Quaile, an illustrator and map maker in Rotterdam. Marit is invented, and so are the clients. I connected Claude Haiku 4.5 to it and asked four things:
+![Fictional illustrator Marit Quaile. The portfolio records work in Dutch and English. A keyword match suggested she teaches English. The revised answer says her portfolio does not mention teaching.](docs/museum-trail.png)
+
+I built this [MCP](https://modelcontextprotocol.io) server so someone hiring a designer can ask an assistant about projects, experience and skills. The server reads the material the designer chooses to share.
+
+**[Read the museum project](portfolio/projects/museum-trail.json)** · [See the five answers on file](portfolio/questions.json) · [Try the sample locally](#try-it-on-your-computer)
+
+## What a hiring manager can ask
+
+Marit Quaile is a fictional illustrator and map maker in Rotterdam. Her clients are fictional too. I connected Claude Haiku 4.5 to the sample portfolio and asked four questions.
 
 | I asked | What Claude found |
 |---|---|
@@ -11,21 +19,23 @@ It comes with a sample portfolio that belongs to Marit Quaile, an illustrator an
 | Does Marit teach English? | The portfolio doesn't mention it |
 | What would it cost? | Prices aren't published, and here is where to write |
 
-My own site has a server like this too. You can ask it something right now, for example from Claude Code:
+## Why the third answer changed
+
+The first version compared the words of a question with keywords. "Does Marit teach English?" contains the word English, so it got the answer about languages, marked as verified, and Claude told me that Marit teaches. I had asked Codex, another AI, to review the project, and it found this.
+
+Now the assistant sees the questions Marit has answered. It can ask for one of those answers verbatim. If it requests a question that isn't on the list, the server returns the available questions without an answer. The assistant still has to decide which question fits.
+
+I put the same 24 questions to both versions, in one chat each. The first version got 3 right and the new one all 24. Most of the 24 were chosen because the first version failed on them, so this shows the fix and says nothing about other questions.
+
+## My own portfolio
+
+My [design portfolio](https://elmahdy.art) has a separate live server. For example, ask which World Bank publications I worked on and compare the answer with the [GPSA publication series](https://elmahdy.art/projects/gpsa-reports). In Claude Code, connect with this command.
 
 ```
 claude mcp add --transport http elmahdy https://elmahdy.art/mcp
 ```
 
-Then ask "Which of Mohamed Elmahdy's projects were done in Arabic?" There is no login.
-
-## The third question went wrong at first
-
-The first version compared the words of a question with keywords. "Does Marit teach English?" contains the word English, so it got the answer about languages, marked as verified, and Claude told me that Marit teaches. I had asked Codex, another AI, to review the project, and it found this.
-
-Now the assistant gets the list of questions that have an answer and picks one itself. It understands what people mean, and in which language. When none of them fits, it can see that too.
-
-I put the same 24 questions to both versions, in one chat each. The first version got 3 right and the new one all 24. Most of the 24 were chosen because the first version failed on them, so this shows the fix and says nothing about other questions.
+There is no login. The live site uses its own code and data. The teaching example above uses the sample in this repository.
 
 ## Try it on your computer
 
@@ -145,6 +155,10 @@ I tested it on Windows, with Claude Code as the only assistant. I haven't tried 
 
 The protocol changed in July 2026. Older assistants say hello first and newer ones don't, so the server answers both at the same address.
 
-## Who made it
+## My role
 
-I'm Mohamed Elmahdy, a graphic designer in Washington DC. Claude Code wrote most of the code. I decided what to build and checked the results. My design work is at [elmahdy.art](https://elmahdy.art).
+I'm [Mohamed Elmahdy](https://elmahdy.art), a graphic designer in Washington, DC. I wanted a hiring manager to be able to check an answer against the work. I reviewed what the assistant said about Marit and compared the two versions on the same questions. Claude Code wrote most of the code. Codex reviewed the sample and helped with the Windows test and this presentation.
+
+## License
+
+The [MIT License](LICENSE) covers the code in this repository. It excludes fonts and artwork, including illustrations, screenshots and graphics. Third party materials retain their own licenses.

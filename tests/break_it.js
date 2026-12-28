@@ -99,10 +99,11 @@ const RULES = [
 async function tests(change) {
   const copy = mkdtempSync(join(tmpdir(), "broken-"));
   try {
-    for (const part of ["src", "tests", "portfolio", "serve.js", "build.js", "package.json", "wrangler.jsonc", "README.md", ".gitignore"]) cpSync(join(ROOT, part), join(copy, part), { recursive: true });
+    for (const part of ["src", "tests", "portfolio", "docs", "LICENSE", "serve.js", "build.js", "package.json", "wrangler.jsonc", "README.md", ".gitignore"]) cpSync(join(ROOT, part), join(copy, part), { recursive: true });
     if (change) {
       const [file, from, to] = change;
-      const text = readFileSync(join(copy, file), "utf8");
+      // Mutation patterns use LF, even on a CRLF checkout.
+      const text = readFileSync(join(copy, file), "utf8").replace(/\r\n/g, "\n");
       if (text.split(from).length !== 2) return { missing: true };
       writeFileSync(join(copy, file), text.replace(from, () => to));
     }

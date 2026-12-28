@@ -2,7 +2,8 @@
   "name": "portfolio-mcp",
   "version": "1.0.0",
   "private": true,
-  "description": "A small MCP server that lets AI assistants read a portfolio.",
+  "license": "MIT",
+  "description": "A read only MCP server for asking about a designer's work, experience and project credits.",
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
