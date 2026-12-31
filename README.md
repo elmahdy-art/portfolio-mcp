@@ -42,7 +42,7 @@ There is no login. The live site uses its own code and data. The teaching exampl
 You need [Node](https://nodejs.org) 22 or newer. The sample server needs no packages, account or API key. Any AI assistant you connect uses its own plan or billing.
 
 ```
-git clone https://github.com/mAhDy505/portfolio-mcp
+git clone https://github.com/elmahdy-art/portfolio-mcp
 cd portfolio-mcp
 node serve.js
 ```
