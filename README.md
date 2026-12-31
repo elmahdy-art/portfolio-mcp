@@ -12,7 +12,7 @@ I built this [MCP](https://modelcontextprotocol.io) server so someone hiring a d
 
 Marit Quaile is a fictional illustrator and map maker in Rotterdam. Her clients are fictional too. I connected Claude Haiku 4.5 to the sample portfolio and asked four questions.
 
-| I asked | What Claude found |
+| I asked | What the assistant found |
 |---|---|
 | Would Marit suit a museum that wants a trail for children in Dutch and English? | Yes. There is one from 2022, drawn and written in both |
 | Does Marit still work at Pennyfeather? | No, that job ended in 2021 |
@@ -21,7 +21,7 @@ Marit Quaile is a fictional illustrator and map maker in Rotterdam. Her clients 
 
 ## Why the third answer changed
 
-The first version compared the words of a question with keywords. "Does Marit teach English?" contains the word English, so it got the answer about languages, marked as verified, and Claude told me that Marit teaches. I had asked Codex, another AI, to review the project, and it found this.
+The first version compared the words of a question with keywords. "Does Marit teach English?" contains the word English, so it got the answer about languages, marked as verified, and the assistant told me that Marit teaches. I found it by running the project through an AI review.
 
 Now the assistant sees the questions Marit has answered. It can ask for one of those answers verbatim. If it requests a question that isn't on the list, the server returns the available questions without an answer. The assistant still has to decide which question fits.
 
@@ -161,7 +161,7 @@ The protocol changed in July 2026. Older assistants say hello first and newer on
 
 ## My role
 
-I'm [Mohamed Elmahdy](https://elmahdy.art), a graphic designer in Washington, DC. I wanted a hiring manager to be able to check an answer against the work. I reviewed what the assistant said about Marit and compared the two versions on the same questions. Claude Code wrote most of the code. Codex reviewed the sample and helped with the Windows test and this presentation.
+I'm [Mohamed Elmahdy](https://elmahdy.art), a graphic designer in Washington, DC. I wanted a hiring manager to be able to check an answer against the work. I reviewed what the assistant said about Marit and compared the two versions on the same questions. I set the rules and directed the work, with AI as my tool for the code.
 
 ## License
 
